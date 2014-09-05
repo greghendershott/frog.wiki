@@ -6,5 +6,6 @@ Here are some examples of sites that use Frog.
 - [λk.(k blog)](https://www.williamjbowman.com/blog/index.html)
 - [TIMB.NET - Coordination & Code](http://timb.net/)
 - [Greg Hendershott](http://www.greghendershott.com/) (duh)
+- [John Clements](http://www.brinckerhoff.org/blog/)
 
 Please feel free to update this.
