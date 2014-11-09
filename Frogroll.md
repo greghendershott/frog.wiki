@@ -7,5 +7,6 @@ Here are some examples of sites that use Frog.
 - [TIMB.NET - Coordination & Code](http://timb.net/)
 - [Greg Hendershott](http://www.greghendershott.com/) (duh)
 - [John Clements](http://www.brinckerhoff.org/blog/)
+- [Arcane Syntax](http://jarcane.github.io/)
 
 Please feel free to update this.
