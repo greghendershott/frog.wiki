@@ -8,5 +8,6 @@ Here are some examples of sites that use Frog.
 - [Greg Hendershott](http://www.greghendershott.com/) (duh)
 - [John Clements](http://www.brinckerhoff.org/blog/)
 - [Arcane Syntax](http://jarcane.github.io/)
+- [Daniel Brunner (Homepage)](http://www.dbrunner.de)
 
 Please feel free to update this.
