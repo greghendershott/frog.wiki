@@ -1,2 +1,3 @@
-The only thing of interest here now is a [[list of sites using Frog|Frogroll]].
+* [[Code snippets|Snippets]]
+* [[List of sites using Frog|Frogroll]] (please add your site as well).
 
