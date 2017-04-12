@@ -9,5 +9,6 @@ Here are some examples of sites that use Frog.
 - [John Clements](http://www.brinckerhoff.org/blog/)
 - [Arcane Syntax](http://jarcane.github.io/)
 - [Daniel Brunner (Homepage)](http://www.dbrunner.de)
+- [Vita tummar — food and noodle blog (Swedish)](http://vitatummar.se)
 
 Please feel free to update this.
