@@ -2,7 +2,6 @@ Here are some examples of sites that use Frog.
 
 - [Racket blog](https://blog.racket-lang.org/)
 - [Pyret](http://pyret.org/)
-- [The Little Calculist](http://calculist.org/)
 - [jao.io](http://jao.io/)
 - [λk.(k blog)](https://www.williamjbowman.com/blog/index.html)
 - [TIMB.NET - Coordination & Code](http://timb.net/)
