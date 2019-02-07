@@ -11,5 +11,6 @@ Here are some examples of sites that use Frog.
 - [Daniel Brunner (Homepage)](http://www.dbrunner.de)
 - [Vita tummar — food and noodle blog (Swedish)](http://vitatummar.se)
 - [Alexis King](https://lexi-lambda.github.io/)
+- [Racket News](https://racket-news.com/)
 
 Please feel free to update this.
