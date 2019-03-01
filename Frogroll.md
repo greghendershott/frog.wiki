@@ -12,5 +12,6 @@ Here are some examples of sites that use Frog.
 - [Vita tummar — food and noodle blog (Swedish)](http://vitatummar.se)
 - [Alexis King](https://lexi-lambda.github.io/)
 - [Racket News](https://racket-news.com/)
+- [Northeastern PRL blog](http://prl.ccs.neu.edu/blog/)
 
 Please feel free to update this.
