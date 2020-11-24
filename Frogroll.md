@@ -12,5 +12,6 @@ Here are some examples of sites that use Frog.
 - [Alexis King](https://lexi-lambda.github.io/)
 - [Racket News](https://racket-news.com/)
 - [Northeastern PRL blog](http://prl.ccs.neu.edu/blog/)
+- [Brian Adkins, Lojic Technologies](https://blog.lojic.com/)
 
 Please feel free to update this.
